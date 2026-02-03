@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "start": "node kill_port.js && node server.js",
-    "server": "node kill_port.js && nodemon server.js"
+    "server": "node kill_port.js && npx nodemon server.js"
   },
   "author": "",
   "license": "ISC",
